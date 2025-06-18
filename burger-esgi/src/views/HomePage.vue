@@ -1,63 +1,30 @@
 <script setup lang="ts">
 import burgerImage from '@/assets/BurgerSlide.jpg';
+import burgerHome from '@/assets/BurgerHomePage.jpeg';
 import "@/assets/HomePage.css"
+import { ref } from 'vue'
+const show = ref(false)
 </script>
 
 
 <template>
-    <!-- <img src="burger-esgi/src/assets/BurgerSlide.jpg"> -->
     <div class="container-slide"> 
     <img :src="burgerImage" alt="Burger" class="slide" loading="lazy" />
-    </div>
     <h2>Heyyyy! On vous propose les meilleurs Burgers ! </h2>
-    <h3>Explorez nos univers</h3>
-
-  <v-row>
-    <v-col cols="12" md="4">
-      <v-card
-        subtitle="This is a card subtitle"
-        text="Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, ratione debitis quis est labore voluptatibus!"
-        title="This is a title"
-      ></v-card>
-
-      <div class="text-center text-caption">Using Props Only</div>
-    </v-col>
-
-    <v-col cols="12" md="4">
-      <v-card>
-        <template v-slot:title>
-          This is a title
-        </template>
-
-        <template v-slot:subtitle>
-          This is a card subtitle
-        </template>
-
-        <template v-slot:text>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, ratione debitis quis est labore voluptatibus!
-        </template>
-      </v-card>
-
-      <div class="text-center text-caption">Using Slots Only</div>
-    </v-col>
-
-    <v-col cols="12" md="4">
-      <v-card>
-        <v-card-item>
-          <v-card-title>This is a title</v-card-title>
-
-          <v-card-subtitle>This is a card subtitle</v-card-subtitle>
-        </v-card-item>
-
-        <v-card-text>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, ratione debitis quis est labore voluptatibus!
-        </v-card-text>
-      </v-card>
-
-      <div class="text-center text-caption">Using Markup Only</div>
-    </v-col>
-  </v-row>
+    </div>
     
+    <h3><p>
+        Chez <strong>Burger Factory</strong>, nous vous proposons une sélection de burgers artisanaux, 
+        préparés avec des ingrédients frais, du pain moelleux et une viande savoureuse. 
+        Que vous soyez fan du classique cheeseburger ou curieux de tester nos recettes originales, 
+        il y en a pour tous les goûts !
+      </p>
+    <img :src="burgerHome" alt="BurgerHome" class="burgerHome"  loading="lazy" />
+    </h3> 
+
+  
+
+
 
 </template>
 

@@ -10,7 +10,7 @@ import HomePage from '@/views/HomePage.vue'
     <!-- <TheWelcome /> -->
     <!-- <MainHeader /> -->
     <Menu />
-     <HomePage/>
+     <!-- <HomePage/> -->
     <v-main>
       <router-view />
     </v-main>
