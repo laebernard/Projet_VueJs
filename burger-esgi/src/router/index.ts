@@ -1,7 +1,8 @@
-import { createRouter, createWebHistory, type NavigationGuardNext, type RouteLocationNormalized } from 'vue-router'
+import { createRouter, createWebHistory } from 'vue-router'
 
 import MainPage from '@/components/MainPage.vue'
-import HelloWorld from '@/components/HelloWorld.vue'
+import ListBurgerPage from '@/views/ListeBurger.vue'
+import PanierPage from '@/views/Panier.vue'
 
 const routes = [
 {
@@ -10,9 +11,14 @@ const routes = [
     component: MainPage,
   },
   {
-    path: '/hello',
-    name: 'hello',
-    component: HelloWorld,
+    path: '/liste-bugers',
+    name: 'burgers',
+    component: ListBurgerPage,
+  },
+  {
+    path: '/panier',
+    name: 'panier',
+    component: PanierPage,
   },
 
 ]
