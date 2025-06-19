@@ -14,6 +14,8 @@
           :subtitle="card.description"
           @open="openDescription(card)"
         />
+        <v-btn color="green" @click="addToCart">Ajouter au panier</v-btn>
+
       </v-col>
     </v-row>
   </v-container>
@@ -39,11 +41,11 @@
       </v-card-text>
 
       <v-card-actions>
-        <v-spacer></v-spacer>
-        <v-btn color="green" @click="addDialog = false">Ajouter au panier</v-btn>
+  <v-spacer></v-spacer>
+  <v-btn color="green" @click="addToCart">Ajouter au panier</v-btn>
+  <v-btn color="red" @click="addDialog = false">Fermer</v-btn>
+</v-card-actions>
 
-        <v-btn color="red" @click="addDialog = false">Fermer</v-btn>
-      </v-card-actions>
     </v-card>
   </v-dialog>
 </template>
@@ -53,6 +55,9 @@ import { ref } from 'vue'
 import Card from '@/components/Card.vue'
 import img1 from '@/assets/ListeBurger.jpg'
 import img2 from '@/assets/ListeBurger2.jpg'
+import { useCartStore } from '@/store/cart'
+const cartStore = useCartStore()
+
 
 const addDialog = ref(false)
 const selectedCard = ref(null)
@@ -76,4 +81,17 @@ function openDescription(card) {
   selectedCard.value = card
   addDialog.value = true
 }
+
+function addToCart() {
+  if (selectedCard.value) {
+    cartStore.addToCart({
+      titre: selectedCard.value.titre,
+      description: selectedCard.value.description,
+      prix: parseFloat(selectedCard.value.prix),
+      imageSrc: selectedCard.value.imageSrc
+    })
+  }
+  addDialog.value = false
+}
+
 </script>
