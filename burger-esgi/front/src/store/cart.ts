@@ -12,9 +12,11 @@ export const useCartStore = defineStore('cart', {
   state: () => ({
     items: [] as CartItem[]
   }),
-  getters: {
+     getters: {
     totalPrice: (state) =>
-      state.items.reduce((sum, item) => sum + item.prix * item.quantite, 0)
+      state.items.reduce((sum, item) => sum + item.prix * item.quantite, 0),
+    totalItems: (state) =>
+      state.items.reduce((sum, item) => sum + item.quantite, 0)
   },
   actions: {
     addToCart(item: Omit<CartItem, 'quantite'>) {
@@ -24,6 +26,7 @@ export const useCartStore = defineStore('cart', {
       } else {
         this.items.push({ ...item, quantite: 1 })
       }
-    }
-  }
+    },
+  },
+    persist: true
 })

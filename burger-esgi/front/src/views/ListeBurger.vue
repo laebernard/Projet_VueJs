@@ -8,13 +8,15 @@
         sm="6"
         md="4"
       >
-        <Card
-          :image-src="card.imageSrc"
-          :title="card.titre"
-          :subtitle="card.description"
-          :prix="card.prix"
-          @open="openDescription(card)"
-        />
+       <Card
+        :image-src="card.imageSrc"
+        :title="card.titre"
+        :subtitle="card.description"
+        :prix="card.prix"
+        @open="openDescription(card)"
+        @add="addToCart(card)"
+      />
+
       </v-col>
     </v-row>
   </v-container>
@@ -40,7 +42,7 @@
     </v-card-text>
 
     <v-card-actions class="dialog-actions">
-      <v-btn color="green" @click="addDialog = false">Ajouter au panier</v-btn>
+      <v-btn color="green" @click="addSelectedToCart">Ajouter au panier</v-btn>
       <v-btn color="red" @click="addDialog = false">Fermer</v-btn>
     </v-card-actions>
   </v-card>
@@ -75,15 +77,21 @@ function openDescription(card) {
   addDialog.value = true
 }
 
-function addToCart() {
-  if (selectedCard.value) {
-    cartStore.addToCart({
-      titre: selectedCard.value.titre,
-      description: selectedCard.value.description,
-      prix: parseFloat(selectedCard.value.prix),
-      imageSrc: selectedCard.value.imageSrc
-    })
-  }
-  addDialog.value = false
+function addToCart(card) {
+  cartStore.addToCart({
+    titre: card.titre,
+    description: card.description,
+    prix: parseFloat(card.prix),
+    imageSrc: card.imageSrc
+  })
 }
+
+function addSelectedToCart() {
+  if (selectedCard.value) {
+    addToCart(selectedCard.value)
+    addDialog.value = false
+  }
+}
+
+
 </script>

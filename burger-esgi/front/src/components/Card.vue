@@ -8,8 +8,7 @@
 
     <v-card-title>{{ title }}</v-card-title>
     <v-card-subtitle>{{ subtitle }}</v-card-subtitle>
-    <v-card-text>{{ prix }} €</v-card-text>
-
+    <v-card-text>{{ prix.toFixed(2) }} €</v-card-text>
     <v-card-actions>
       <v-btn color="green" @click.stop="emit('add')">Ajouter au panier</v-btn>
     </v-card-actions>
@@ -23,7 +22,7 @@ defineProps({
   imageSrc: String,
   title: String,
   subtitle: String,
-  prix: String,
+  prix: Number,
   maxWidth: {
     type: [String, Number],
     default: 400
