@@ -1,0 +1,23 @@
+.custom-card {
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.custom-img {
+  object-fit: cover;
+}
+
+.custom-title {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.custom-subtitle {
+  color: #777;
+}
+
+.v-card-action {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: green;
+}
