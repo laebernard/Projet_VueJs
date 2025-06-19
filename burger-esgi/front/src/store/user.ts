@@ -13,9 +13,5 @@ export const useUserStore = defineStore('user', {
       this.hasSeenModal = true
     },
   },
-<<<<<<< HEAD
-  // persist: true
-=======
   persist: true
->>>>>>> feature/ConfirmationPage
 })
