@@ -2,6 +2,7 @@ import { createRouter, createWebHistory, type NavigationGuardNext, type RouteLoc
 
 import MainPage from '@/components/MainPage.vue'
 import HelloWorld from '@/components/HelloWorld.vue'
+import CommandePage from '@/views/Commande.vue'
 
 const routes = [
 {
@@ -13,6 +14,11 @@ const routes = [
     path: '/hello',
     name: 'hello',
     component: HelloWorld,
+  },
+   {
+    path: '/commande',
+    name: 'commande',
+    component: CommandePage,
   },
 
 ]

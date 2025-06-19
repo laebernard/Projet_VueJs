@@ -1,5 +1,4 @@
 <template>
-  <v-app>
     <v-app-bar>
 
       <v-toolbar-title>Mon Application</v-toolbar-title>
@@ -15,5 +14,4 @@
       </v-btn>
 
     </v-app-bar>
-  </v-app>
 </template>
