@@ -3,8 +3,8 @@ import { createRouter, createWebHistory } from 'vue-router'
 import ListBurgerPage from '@/views/ListeBurger.vue'
 import PanierPage from '@/views/Panier.vue'
 import CommandePage from '@/views/Commande.vue'
-
 import HomePage from '@/views/HomePage.vue'
+
 const routes = [
 {
     path: '/',
@@ -20,11 +20,6 @@ const routes = [
     path: '/liste-bugers',
     name: 'burgers',
     component: ListBurgerPage,
-  },
-  {
-    path: '/panier',
-    name: 'panier',
-    component: PanierPage,
   },
   {
     path: '/panier',
