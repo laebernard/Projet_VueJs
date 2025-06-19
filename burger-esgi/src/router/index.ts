@@ -9,7 +9,7 @@ const routes = [
 {
     path: '/',
     name: 'home',
-    component: MainPage,
+    component: HomePage,
   },
   {
     path: '/hello',
@@ -21,7 +21,6 @@ const routes = [
     name: 'commande',
     component: CommandePage,
   },
-    { path: '/HomePage', name: 'home', component: HomePage},
 
 ]
 
