@@ -1,6 +1,5 @@
 <template>
-  <v-app>
-    <v-app-bar>
+    <v-app-bar style="background-color: #f8f8ee;">
 
       <v-toolbar-title>Mon Application</v-toolbar-title>
       <div class="center-buttons">
@@ -15,5 +14,4 @@
       </v-btn>
 
     </v-app-bar>
-  </v-app>
 </template>

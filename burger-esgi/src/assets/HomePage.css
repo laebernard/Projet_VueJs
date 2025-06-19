@@ -1,4 +1,4 @@
-.slide{width:100%;}
+.slide{width:100%;position: relative;height: 749px;margin-bottom:40px;}
 h2,h3 {text-align:center;}
 h3{
     display:flex;
@@ -6,11 +6,25 @@ h3{
     gap: 160px;
     align-items:center;
     padding:0px 20px;
+    margin-bottom:40px;
 }
-
-p{
+main{
+    background-color:antiquewhite;
+}
+.description{
 width: 37%;
 font-size: 28px;
 font-weight:
 }
-.burgerHome{width: 31%;};
+.burgerHome{width: 31%;
+    box-shadow: 1px 2px 5px black;
+    border-radius: 6px;}
+
+.Title-slide{
+    font-weight: 800;
+    position: absolute;
+    color: #f8f8ee;;
+    left: 119px;
+    top: 600px;
+    font-size: 38px;
+}
