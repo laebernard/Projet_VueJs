@@ -1,9 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-import MainPage from '@/components/MainPage.vue'
 import ListBurgerPage from '@/views/ListeBurger.vue'
 import PanierPage from '@/views/Panier.vue'
-import HelloWorld from '@/components/HelloWorld.vue'
 import CommandePage from '@/views/Commande.vue'
 
 import HomePage from '@/views/HomePage.vue'
