@@ -41,8 +41,10 @@
 <script setup>
 import { ref } from 'vue';
 import { useRouter } from 'vue-router';
+import { useCartStore } from '@/store/cart';
 
 const router = useRouter();
+const cartStore = useCartStore();
 
 const order = ref({
   name: '',
@@ -59,11 +61,10 @@ const form = ref(null);
 
 const submitOrder = async () => {
   const isValid = form.value.validate();
-  console.log(isValid)
   if (isValid) {
     try {
       await fakeApiCall(order.value);
-      console.log('Panier vidé');
+      cartStore.clearCart(); 
       router.push('/confirmation');
     } catch (error) {
       alert('Une erreur est survenue lors de la commande.');

@@ -24,6 +24,9 @@ export const useCartStore = defineStore('cart', {
       } else {
         this.items.push({ ...item, quantite: 1 })
       }
-    }
+    },
+    clearCart() {
+      this.items = []
+  }
   }
 })
