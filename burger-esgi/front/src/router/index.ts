@@ -4,6 +4,7 @@ import ListBurgerPage from '@/views/ListeBurger.vue'
 import PanierPage from '@/views/Panier.vue'
 import CommandePage from '@/views/Commande.vue'
 import HomePage from '@/views/HomePage.vue'
+import ConfirmationPage from '@/views/Confirmation.vue'
 
 const routes = [
 {
@@ -26,10 +27,15 @@ const routes = [
     name: 'panier',
     component: PanierPage,
   },
-   {
+  {
     path: '/commande',
     name: 'commande',
     component: CommandePage,
+  },
+  {
+    path: '/confirmation',
+    name: 'confirmation',
+    component: ConfirmationPage,
   },
 
 ]
