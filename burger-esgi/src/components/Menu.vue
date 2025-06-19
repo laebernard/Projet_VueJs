@@ -1,5 +1,5 @@
 <template>
-    <v-app-bar style="background-color: #f8f8ee;">
+    <v-app-bar>
 
       <v-toolbar-title>Mon Application</v-toolbar-title>
       <div class="center-buttons">
