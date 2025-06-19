@@ -35,10 +35,32 @@
         cover
         class="dialog-image"
       ></v-img>
+      
       <p>{{ selectedCard?.description }}</p>
       <p><strong>{{ selectedCard?.prix }} €</strong></p>
 
-      <v-number-input control-variant="split"></v-number-input>
+      <div v-if="customIngredients.length > 0">
+        <h3>Ingrédients</h3>
+        <v-list dense>
+          <v-list-item
+            v-for="(ingredient, index) in customIngredients"
+            :key="index"
+          >
+            <v-list-item-title>{{ ingredient.name }}</v-list-item-title>
+            <v-list-item-action>
+              <v-btn icon size="small" @click="decreaseIngredient(index)">
+                <v-icon>mdi-minus</v-icon>
+              </v-btn>
+              <span class="mx-1">{{ ingredient.qty }}</span>
+              <v-btn icon size="small" @click="increaseIngredient(index)">
+                <v-icon>mdi-plus</v-icon>
+              </v-btn>
+            </v-list-item-action>
+          </v-list-item>
+        </v-list>
+      </div>
+
+      <v-number-input control-variant="split" v-model="selectedQty"></v-number-input>
     </v-card-text>
 
     <v-card-actions class="dialog-actions">
@@ -47,6 +69,7 @@
     </v-card-actions>
   </v-card>
 </v-dialog>
+
 </template>
 
 <script setup>
@@ -58,6 +81,8 @@ const cartStore = useCartStore()
 const addDialog = ref(false)
 const selectedCard = ref(null)
 const cards = ref([])
+const customIngredients = ref([])
+const selectedQty = ref(1)
 
 async function loadBurgers() {
   try {
@@ -75,23 +100,38 @@ onMounted(() => {
 function openDescription(card) {
   selectedCard.value = card
   addDialog.value = true
+  selectedQty.value = 1
+  customIngredients.value = card.ingredients.map(ing => ({
+    name: ing,
+    qty: 1
+  }))
 }
 
-function addToCart(card) {
+function addToCart(card, ingredients = null, quantite = 1) {
   cartStore.addToCart({
     titre: card.titre,
     description: card.description,
     prix: parseFloat(card.prix),
-    imageSrc: card.imageSrc
+    imageSrc: card.imageSrc,
+    quantite: quantite,
+    ingredients: ingredients || card.ingredients.map(name => ({ name, qty: 1 }))
   })
 }
 
 function addSelectedToCart() {
   if (selectedCard.value) {
-    addToCart(selectedCard.value)
+    addToCart(selectedCard.value, customIngredients.value, selectedQty.value)
     addDialog.value = false
   }
 }
 
+function increaseIngredient(index) {
+  customIngredients.value[index].qty++
+}
 
+function decreaseIngredient(index) {
+  if (customIngredients.value[index].qty > 0) {
+    customIngredients.value[index].qty--
+  }
+}
 </script>
