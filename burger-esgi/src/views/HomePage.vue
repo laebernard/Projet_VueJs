@@ -2,17 +2,30 @@
 import burgerImage from '@/assets/BurgerSlide.jpg'
 import burgerHome from '@/assets/BurgerHomePage.jpeg'
 import '@/assets/HomePage.css'
+import { useUserStore } from '@/store/user'
 import { ref, onMounted } from 'vue'
 
-const prenom = ref('')
 const showInputModal = ref(false)
 const showWelcomeModal = ref(false)
-
+const prenom = ref('')
+const userStore = useUserStore()
 onMounted(() => {
-  showInputModal.value = true
+//   showInputModal.value = true
+// })
+
+// function validerPrenom() {
+//   showInputModal.value = false
+//   showWelcomeModal.value = true
+// }
+
+  if (!userStore.hasSeenModal) {
+    showInputModal.value = true
+    userStore.markModalAsSeen()
+  }
 })
 
 function validerPrenom() {
+  userStore.setPrenom(prenom.value)
   showInputModal.value = false
   showWelcomeModal.value = true
 }
