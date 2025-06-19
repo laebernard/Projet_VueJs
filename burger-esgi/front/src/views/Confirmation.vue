@@ -11,13 +11,6 @@
 
 <script setup>
 import { useUserStore } from '@/store/user'
+import '@/assets/confirmation.css'
 const userStore = useUserStore()
 </script>
-
-<<<<<<< HEAD
-<style scoped lang="css">
-=======
-<style scoped lang="scss">
->>>>>>> dev
-@use '@/assets/confirmation.css';
-</style>
