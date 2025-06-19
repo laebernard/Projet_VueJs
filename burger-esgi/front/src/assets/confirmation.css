@@ -1,0 +1,39 @@
+.confirmation-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 2rem;
+  color: #333;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.confirmation-message {
+  font-size: 1.8rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.confirmation-message strong {
+  color: #d32f2f;
+}
+
+.home-button {
+  font-size: 1.1rem;
+  color: #fff !important;
+  background-color: #d32f2f;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-transform: none;
+  transition: background-color 0.3s ease;
+}
+
+.home-button:hover {
+  background-color: #b71c1c;
+}
