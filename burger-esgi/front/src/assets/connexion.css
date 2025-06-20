@@ -1,0 +1,17 @@
+.form-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-content {
+  max-width: 400px;
+  width: 100%;
+}
+
+.inscription-link {
+  color: #1976d2;
+  text-decoration: underline;
+  cursor: pointer;
+}

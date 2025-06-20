@@ -1,0 +1,81 @@
+<template>
+  <v-container class="form-container" fluid>
+    <v-form ref="form" @submit.prevent="submitLogin" v-model="valid" class="form-content">
+      <v-text-field
+        v-model="email"
+        label="Email"
+        :rules="[rules.required, rules.email]"
+        required
+      />
+      <v-text-field
+        v-model="password"
+        label="Mot de passe"
+        type="password"
+        :rules="[rules.required]"
+        required
+      />
+
+      <v-btn :disabled="!valid" type="submit" color="primary">Se connecter</v-btn>
+
+      <p>
+        Vous n'avez pas de compte ?
+        <router-link to="/inscription" class="inscription-link">
+          Inscrivez-vous
+        </router-link>
+      </p>
+      <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
+    </v-form>
+  </v-container>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+import { useUserStore } from '@/store/user'
+import '@/assets/connexion.css'
+
+const router = useRouter()
+const userStore = useUserStore()
+
+const email = ref('')
+const password = ref('')
+const valid = ref(false)
+const error = ref(null)
+const form = ref(null)
+
+const rules = {
+  required: v => !!v || 'Ce champ est requis',
+  email: v => /.+@.+\..+/.test(v) || 'Email invalide'
+}
+
+async function submitLogin() {
+  if (!form.value.validate()) return
+
+  try {
+    const res = await fetch('http://localhost:3000/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email.value,
+        password: password.value
+      })
+    })
+
+    if (!res.ok) {
+      const data = await res.json()
+      error.value = data.message || 'Email ou mot de passe incorrect'
+      return
+    }
+
+    const data = await res.json()
+    userStore.setUser(data.user, data.accessToken)
+    localStorage.setItem('token', data.accessToken)
+
+    router.push('/home')
+  } catch (e) {
+    error.value = 'Erreur de mot de passe ou email'
+  }
+}
+
+
+</script>
