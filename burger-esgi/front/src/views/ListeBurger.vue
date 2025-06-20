@@ -46,7 +46,7 @@
             :key="index"
           >
             <v-list-item-title>{{ ingredient.name }}</v-list-item-title>
-            <v-list-item-action>
+            <v-list-item-action style="padding:8px;justify-content:center;">
               <v-btn icon size="small" @click="decreaseIngredient(index)">
                 <v-icon>mdi-minus</v-icon>
               </v-btn>
