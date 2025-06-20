@@ -19,12 +19,18 @@ export const useCartStore = defineStore('cart', {
       state.items.reduce((sum, item) => sum + item.quantite, 0)
   },
   actions: {
-    addToCart(item: Omit<CartItem, 'quantite'>) {
+    addToCart(item: Omit<CartItem, 'quantite'>, quantite = 1) {
       const existing = this.items.find(i => i.titre === item.titre)
       if (existing) {
-        existing.quantite++
+        existing.quantite += quantite
       } else {
-        this.items.push({ ...item, quantite: 1 })
+        this.items.push({ ...item, quantite })
+      }
+    },
+    updateQuantity(titre: string, quantite: number) {
+      const item = this.items.find(i => i.titre === titre)
+      if (item) {
+        item.quantite = quantite
       }
     },
     clearCart() {
