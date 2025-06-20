@@ -21,7 +21,7 @@
 
         <p>
           Vous n'avez pas de compte ?
-          <router-link to="/inscription" class="inscription-link">
+          <router-link to="/inscription" class="inscription-link" style="color:#7b6355;" >
             <strong> Inscrivez-vous </strong>
           </router-link>
         </p>

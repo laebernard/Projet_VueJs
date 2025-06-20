@@ -32,7 +32,7 @@ function validerPrenom() {
 </script>
 
 <template>
-  <v-app>
+  
     <!-- Slide + texte -->
     <div class="container-slide">
       <img :src="burgerImage" alt="Burger" class="slide" loading="lazy" />
@@ -85,5 +85,5 @@ function validerPrenom() {
         </v-card-actions>
       </v-card>
     </v-dialog>
-  </v-app>
+  
 </template>
