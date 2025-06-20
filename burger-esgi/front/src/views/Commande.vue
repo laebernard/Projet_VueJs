@@ -1,10 +1,10 @@
 <template>
   <v-container class="py-5">
     <v-card elevation="2" class="pa-5">
-      <v-card-title class="text-h5 mb-4">📝 Finaliser ma commande</v-card-title>
+      <v-card-title class="text-h5 mb-4">Finaliser ma commande</v-card-title>
       <v-form ref="form" @submit.prevent="submitOrder">
         <v-row dense>
-          <v-col cols="12">
+          <!-- <v-col cols="12">
             <v-text-field
               v-model="order.name"
               label="Nom"
@@ -20,7 +20,7 @@
               :rules="[rules.required, rules.email]"
               required
             ></v-text-field>
-          </v-col>
+          </v-col> -->
 
           <v-col cols="12">
             <v-text-field
@@ -60,8 +60,8 @@ const rules = {
 const form = ref(null);
 
 const submitOrder = async () => {
-  const isValid = form.value.validate();
-  if (isValid) {
+  const result = await form.value.validate();
+  if (result.valid) {
     try {
       await fakeApiCall(order.value);
       cartStore.clearCart(); 
