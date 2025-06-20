@@ -10,9 +10,9 @@
       >
        <Card
         :image-src="card.imageSrc"
-        :title="card.titre"
+        :name="card.name"
         :subtitle="card.description"
-        :prix="card.prix"
+        :price="card.price"
         @open="openDescription(card)"
         @add="addToCart(card)"
       />
@@ -24,7 +24,7 @@
 <v-dialog v-model="addDialog" max-width="400">
   <v-card class="dialog-card">
     <v-card-title class="dialog-title">
-      {{ selectedCard?.titre || 'Détails' }}
+      {{ selectedCard?.name || 'Détails' }}
     </v-card-title>
 
     <v-card-text class="dialog-text">
@@ -37,7 +37,7 @@
       ></v-img>
       
       <p>{{ selectedCard?.description }}</p>
-      <p><strong>{{ selectedCard?.prix }} €</strong></p>
+      <p><strong>{{ selectedCard?.price }} €</strong></p>
 
       <div v-if="customIngredients.length > 0">
         <h3>Ingrédients</h3>
@@ -112,13 +112,13 @@ function openDescription(card: any) {
   }))
 }
 
-function addToCart(card: any, ingredients = null, quantite = 1) {
+function addToCart(card: any, ingredients = null, quantity = 1) {
   cartStore.addToCart({
-  titre: card.titre,
+  name: card.name,
   description: card.description,
-  prix: parseFloat(card.prix),
+  price: parseFloat(card.price),
   imageSrc: card.imageSrc
-}, quantite)
+}, quantity)
 
 }
 

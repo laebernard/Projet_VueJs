@@ -1,11 +1,11 @@
 import { defineStore } from 'pinia'
 
 export interface CartItem {
-  titre: string
+  name: string
   description: string
-  prix: number
+  price: number
   imageSrc: string
-  quantite: number
+  quantity: number
 }
 
 export const useCartStore = defineStore('cart', {
@@ -14,23 +14,25 @@ export const useCartStore = defineStore('cart', {
   }),
      getters: {
     totalPrice: (state) =>
-      state.items.reduce((sum, item) => sum + item.prix * item.quantite, 0),
+      state.items.reduce((sum, item) => sum + item.price * item.quantity, 0),
     totalItems: (state) =>
-      state.items.reduce((sum, item) => sum + item.quantite, 0)
+      state.items.reduce((sum, item) => sum + item.quantity, 0)
   },
   actions: {
-    addToCart(item: Omit<CartItem, 'quantite'>, quantite = 1) {
-      const existing = this.items.find(i => i.titre === item.titre)
+    addToCart(item: Omit<CartItem, 'quantity'>, quantity = 1) {
+      console.log("cart")
+      const existing = this.items.find(i => i.name === item.name)
+      console.log("existing", existing)
       if (existing) {
-        existing.quantite += quantite
+        existing.quantity += quantity
       } else {
-        this.items.push({ ...item, quantite })
+        this.items.push({ ...item, quantity })
       }
     },
-    updateQuantity(titre: string, quantite: number) {
-      const item = this.items.find(i => i.titre === titre)
+    updateQuantity(name: string, quantity: number) {
+      const item = this.items.find(i => i.name === name)
       if (item) {
-        item.quantite = quantite
+        item.quantity = quantity
       }
     },
     clearCart() {

@@ -14,9 +14,9 @@
   "burgers": [
     {
       "id": 1,
-      "titre": "Classic Cheeseburger",
+      "name": "Classic Cheeseburger",
       "description": "Un cheeseburger classique avec cheddar fondant.",
-      "prix": 12.5,
+      "price": 12.5,
       "imageSrc": "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
       "ingredients": [
         "Pain brioché",
@@ -31,9 +31,9 @@
     },
     {
       "id": 2,
-      "titre": "Bacon BBQ Burger",
+      "name": "Bacon BBQ Burger",
       "description": "Burger garni de bacon croustillant et sauce barbecue.",
-      "prix": 14,
+      "price": 14,
       "imageSrc": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
       "ingredients": [
         "Pain sésame",
@@ -46,9 +46,9 @@
     },
     {
       "id": 3,
-      "titre": "Veggie Delight",
+      "name": "Veggie Delight",
       "description": "Un burger végétarien plein de saveurs.",
-      "prix": 11,
+      "price": 11,
       "imageSrc": "https://images.pexels.com/photos/3607284/pexels-photo-3607284.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
       "ingredients": [
         "Pain complet",
@@ -62,9 +62,9 @@
     },
     {
       "id": 4,
-      "titre": "Spicy Chicken Burger",
+      "name": "Spicy Chicken Burger",
       "description": "Poulet croustillant et sauce piquante.",
-      "prix": 13.5,
+      "price": 13.5,
       "imageSrc": "https://images.pexels.com/photos/918581/pexels-photo-918581.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
       "ingredients": [
         "Pain brioché",

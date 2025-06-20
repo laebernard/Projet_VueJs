@@ -6,9 +6,9 @@
   >
     <v-img :height="imageHeight" :src="imageSrc" cover></v-img>
 
-    <v-card-title>{{ title }}</v-card-title>
+    <v-card-title>{{ name }}</v-card-title>
     <v-card-subtitle>{{ subtitle }}</v-card-subtitle>
-    <v-card-text><strong>{{ prix.toFixed(2) }} €</strong></v-card-text>
+    <v-card-text><strong>{{ price.toFixed(2) }} €</strong></v-card-text>
     <v-card-actions>
       <v-btn color="green" @click.stop="emit('add')">Ajouter au panier</v-btn>
     </v-card-actions>
@@ -20,9 +20,9 @@ const emit = defineEmits(['open', 'add'])
 
 defineProps({
   imageSrc: String,
-  title: String,
+  name: String,
   subtitle: String,
-  prix: Number,
+  price: Number,
   maxWidth: {
     type: [String, Number],
     default: 400
