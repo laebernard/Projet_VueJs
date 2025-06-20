@@ -60,7 +60,11 @@
         </v-list>
       </div>
 
-      <v-number-input control-variant="split" v-model="selectedQty"></v-number-input>
+      <v-number-input
+        control-variant="split"
+        v-model="selectedQty"
+        @update:modelValue="onQuantityChange"
+      />
     </v-card-text>
 
     <v-card-actions class="dialog-actions">
@@ -72,16 +76,16 @@
 
 </template>
 
-<script setup>
+<script setup lang="ts">
 import { ref, onMounted } from 'vue'
 import Card from '@/components/Card.vue'
 import { useCartStore } from '@/store/cart'
 
 const cartStore = useCartStore()
 const addDialog = ref(false)
-const selectedCard = ref(null)
-const cards = ref([])
-const customIngredients = ref([])
+const selectedCard = ref<any>(null)
+const cards = ref<any[]>([])
+const customIngredients = ref<{ name: string, qty: number }[]>([])
 const selectedQty = ref(1)
 
 async function loadBurgers() {
@@ -97,25 +101,24 @@ onMounted(() => {
   loadBurgers()
 })
 
-function openDescription(card) {
+function openDescription(card: any) {
   selectedCard.value = card
   addDialog.value = true
   selectedQty.value = 1
-  customIngredients.value = card.ingredients.map(ing => ({
+  customIngredients.value = card.ingredients.map((ing: string) => ({
     name: ing,
     qty: 1
   }))
 }
 
-function addToCart(card, ingredients = null, quantite = 1) {
+function addToCart(card: any, ingredients = null, quantite = 1) {
   cartStore.addToCart({
-    titre: card.titre,
-    description: card.description,
-    prix: parseFloat(card.prix),
-    imageSrc: card.imageSrc,
-    quantite: quantite,
-    ingredients: ingredients || card.ingredients.map(name => ({ name, qty: 1 }))
-  })
+  titre: card.titre,
+  description: card.description,
+  prix: parseFloat(card.prix),
+  imageSrc: card.imageSrc
+}, quantite)
+
 }
 
 function addSelectedToCart() {
@@ -125,13 +128,17 @@ function addSelectedToCart() {
   }
 }
 
-function increaseIngredient(index) {
+function increaseIngredient(index: number) {
   customIngredients.value[index].qty++
 }
 
-function decreaseIngredient(index) {
+function decreaseIngredient(index: number) {
   if (customIngredients.value[index].qty > 0) {
     customIngredients.value[index].qty--
   }
+}
+
+function onQuantityChange(newQty: number) {
+  selectedQty.value = newQty
 }
 </script>
