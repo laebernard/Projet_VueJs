@@ -1,0 +1,60 @@
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.cart-item {
+  margin-bottom: 16px;
+}
+
+.cart-item-line {
+  display: flex;
+  justify-content: space-between;
+}
+
+.divider {
+  margin: 8px 0;
+}
+
+.total-divider {
+  margin: 24px 0;
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+}
+
+.payment-card {
+  padding: 16px;
+}
+
+.pay-button {
+  margin-bottom: 16px;
+}
+
+.payment-text {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.payment-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-icon {
+  width: 50px;
+  margin: 0 10px;
+}
+
+.empty-alert {
+  margin-top: 24px;
+}
