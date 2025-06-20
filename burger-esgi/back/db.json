@@ -1,38 +1,73 @@
 {
-  "users": [],
+  "users": [
+    {
+      "email": "laetitia@gmail.com",
+      "password": "$2a$10$ikfpOA4sMXvghrOhFbePUuhpJtYq.UZvgQbuwQ3XqOb0ztfR.kKyq",
+      "id": 1
+    }
+  ],
   "burgers": [
     {
       "id": 1,
       "titre": "Classic Cheeseburger",
       "description": "Un cheeseburger classique avec cheddar fondant.",
-      "prix": 12.50,
+      "prix": 12.5,
       "imageSrc": "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-      "ingredients": ["Pain brioché", "Boeuf", "Cheddar", "Salade", "Tomate", "Oignons", "Cornichons", "Ketchup"]
+      "ingredients": [
+        "Pain brioché",
+        "Boeuf",
+        "Cheddar",
+        "Salade",
+        "Tomate",
+        "Oignons",
+        "Cornichons",
+        "Ketchup"
+      ]
     },
     {
-    "id": 2,
-    "titre": "Bacon BBQ Burger",
-    "description": "Burger garni de bacon croustillant et sauce barbecue.",
-    "prix": 14.00,
-    "imageSrc": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-    "ingredients": ["Pain sésame", "Boeuf", "Bacon", "Cheddar", "Oignons frits", "Sauce BBQ"]
+      "id": 2,
+      "titre": "Bacon BBQ Burger",
+      "description": "Burger garni de bacon croustillant et sauce barbecue.",
+      "prix": 14,
+      "imageSrc": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain sésame",
+        "Boeuf",
+        "Bacon",
+        "Cheddar",
+        "Oignons frits",
+        "Sauce BBQ"
+      ]
     },
     {
-    "id": 3,
-    "titre": "Veggie Delight",
-    "description": "Un burger végétarien plein de saveurs.",
-    "prix": 11.00,
-    "imageSrc": "https://images.pexels.com/photos/3607284/pexels-photo-3607284.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-    "ingredients": ["Pain complet", "Galette de légumes", "Avocat", "Salade", "Tomate", "Oignons rouges", "Sauce maison"]
+      "id": 3,
+      "titre": "Veggie Delight",
+      "description": "Un burger végétarien plein de saveurs.",
+      "prix": 11,
+      "imageSrc": "https://images.pexels.com/photos/3607284/pexels-photo-3607284.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain complet",
+        "Galette de légumes",
+        "Avocat",
+        "Salade",
+        "Tomate",
+        "Oignons rouges",
+        "Sauce maison"
+      ]
     },
     {
-    "id": 4,
-    "titre": "Spicy Chicken Burger",
-    "description": "Poulet croustillant et sauce piquante.",
-    "prix": 13.50,
-    "imageSrc": "https://images.pexels.com/photos/918581/pexels-photo-918581.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
-    "ingredients": ["Pain brioché", "Poulet frit", "Salade", "Tomate", "Mayonnaise épicée"]
+      "id": 4,
+      "titre": "Spicy Chicken Burger",
+      "description": "Poulet croustillant et sauce piquante.",
+      "prix": 13.5,
+      "imageSrc": "https://images.pexels.com/photos/918581/pexels-photo-918581.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain brioché",
+        "Poulet frit",
+        "Salade",
+        "Tomate",
+        "Mayonnaise épicée"
+      ]
     }
-
   ]
 }
