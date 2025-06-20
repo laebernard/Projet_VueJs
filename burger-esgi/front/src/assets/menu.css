@@ -1,0 +1,22 @@
+.v-app-bar.v-app-bar {
+  background-color: white;
+}
+
+.v-toolbar-title.v-toolbar-title {
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  background: #f8f8ee;
+}
+
+.v-app-bar .v-btn.v-btn {
+  font-size: 1rem;
+  text-transform: none;
+}
+
+.center-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-grow: 0;
+}

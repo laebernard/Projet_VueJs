@@ -1,0 +1,115 @@
+{
+  "users": [
+    {
+      "email": "laetitia@gmail.com",
+      "password": "$2a$10$ikfpOA4sMXvghrOhFbePUuhpJtYq.UZvgQbuwQ3XqOb0ztfR.kKyq",
+      "id": 1
+    },
+    {
+      "email": "laetitia.bernard1806@gmail.com",
+      "password": "$2a$10$cJEYTfVl8N6/UpeE9wfEu.3Ed65z4kFODdP4iC.491/D9zdyoQJz6",
+      "id": 2
+    },
+    {
+      "email": "lisa@gmail.com",
+      "password": "$2a$10$WB2Woa5dQpLrMRpQ341abe/zHFoQAT485gz5kfC2o7hyvGdygLaF.",
+      "id": 3
+    }
+  ],
+  "burgers": [
+    {
+      "id": 1,
+      "name": "Classic Cheeseburger",
+      "description": "Un cheeseburger classique avec cheddar fondant.",
+      "price": 12.5,
+      "imageSrc": "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain brioché",
+        "Boeuf",
+        "Cheddar",
+        "Salade",
+        "Tomate",
+        "Oignons",
+        "Cornichons",
+        "Ketchup"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bacon BBQ Burger",
+      "description": "Burger garni de bacon croustillant et sauce barbecue.",
+      "price": 14,
+      "imageSrc": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain sésame",
+        "Boeuf",
+        "Bacon",
+        "Cheddar",
+        "Oignons frits",
+        "Sauce BBQ"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Veggie Delight",
+      "description": "Un burger végétarien plein de saveurs.",
+      "price": 11,
+      "imageSrc": "https://images.pexels.com/photos/3607284/pexels-photo-3607284.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain complet",
+        "Galette de légumes",
+        "Avocat",
+        "Salade",
+        "Tomate",
+        "Oignons rouges",
+        "Sauce maison"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Spicy Chicken Burger",
+      "description": "Poulet croustillant et sauce piquante.",
+      "price": 13.5,
+      "imageSrc": "https://images.pexels.com/photos/918581/pexels-photo-918581.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain brioché",
+        "Poulet frit",
+        "Salade",
+        "Tomate",
+        "Mayonnaise épicée"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Double Beef Deluxe",
+      "description": "Deux steaks juteux avec double fromage et sauce spéciale.",
+      "price": 16,
+      "imageSrc": "https://images.pexels.com/photos/2983101/pexels-photo-2983101.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain sésame",
+        "Double boeuf",
+        "Double cheddar",
+        "Salade",
+        "Tomate",
+        "Oignons caramélisés",
+        "Sauce spéciale"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Blue Cheese Burger",
+      "description": "Un burger au fromage bleu pour les amateurs de saveurs fortes.",
+      "price": 14.5,
+      "imageSrc": "https://images.pexels.com/photos/5175505/pexels-photo-5175505.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain rustique",
+        "Boeuf",
+        "Fromage bleu",
+        "Roquette",
+        "Noix",
+        "Confiture d'oignons"
+      ]
+    }
+
+  ]
+}
