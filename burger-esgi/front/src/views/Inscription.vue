@@ -22,7 +22,7 @@
         required
       />
 
-      <v-btn :disabled="!valid" type="submit" color="primary">S'inscrire</v-btn>
+      <v-btn :disabled="!valid" type="submit" color="#7b6355">S'inscrire</v-btn>
 
       <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
     </v-form>

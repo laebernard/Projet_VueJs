@@ -32,7 +32,7 @@
           </v-col>
         </v-row>
 
-        <v-btn color="primary" type="submit" class="mt-4">Passer la commande</v-btn>
+        <v-btn color="#7b6355" type="submit" class="mt-4">Passer la commande</v-btn>
       </v-form>
     </v-card>
   </v-container>

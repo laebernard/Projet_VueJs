@@ -15,7 +15,7 @@
         required
       />
 
-      <v-btn :disabled="!valid" type="submit" color="primary">Se connecter</v-btn>
+      <v-btn :disabled="!valid" type="submit" color="#7b6355">Se connecter</v-btn>
 
       <p>
         Vous n'avez pas de compte ?
