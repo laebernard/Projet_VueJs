@@ -9,6 +9,11 @@
       "email": "laetitia.bernard1806@gmail.com",
       "password": "$2a$10$cJEYTfVl8N6/UpeE9wfEu.3Ed65z4kFODdP4iC.491/D9zdyoQJz6",
       "id": 2
+    },
+    {
+      "email": "lisa@gmail.com",
+      "password": "$2a$10$WB2Woa5dQpLrMRpQ341abe/zHFoQAT485gz5kfC2o7hyvGdygLaF.",
+      "id": 3
     }
   ],
   "burgers": [

@@ -14,7 +14,6 @@ main{
 .description{
 width: 37%;
 font-size: 28px;
-font-weight:
 }
 .burgerHome{width: 31%;
     box-shadow: 1px 2px 5px black;
@@ -27,4 +26,8 @@ font-weight:
     left: 119px;
     top: 600px;
     font-size: 38px;
+}
+
+.v-card-text p {
+    margin-bottom: 16px;
 }

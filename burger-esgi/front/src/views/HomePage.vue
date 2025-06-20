@@ -39,7 +39,7 @@ function validerPrenom() {
       <span class="Title-slide">Heyyyy! Bienvenue dans notre univers meilleurs Burgers ! </span>
     </div>
 
-    <h3><span class="description">Chez <strong>Burger Factory</strong>, nous vous proposons une sélection de burgers artisanaux,
+    <h3><span class="description">Chez <strong>Burger-Esgi</strong>, nous vous proposons une sélection de burgers artisanaux,
         préparés avec des ingrédients frais, du pain moelleux et une viande savoureuse.
         Que vous soyez fan du classique cheeseburger ou curieux de tester nos recettes originales,
         il y en a pour tous les goûts !</span>
@@ -51,10 +51,7 @@ function validerPrenom() {
     <v-dialog v-model="showInputModal" persistent max-width="500">
       <v-card>
         <v-card-title class="text-h6">
-          Bienvenue chez Burger Factory 🍔
-          <v-btn icon @click="showInputModal = false">
-            <v-icon>mdi-close</v-icon>
-         </v-btn>
+          Bienvenue chez Burger-Esgi 🍔
         </v-card-title>
         <v-card-text>
           <p>Nous sommes ravis de vous accueillir !</p>
@@ -77,7 +74,7 @@ function validerPrenom() {
     <v-dialog v-model="showWelcomeModal" max-width="500">
       <v-card>
         <v-card-title class="text-h6">
-          Bonjour {{ prenom }} 👋
+          Bonjour {{ prenom }} 
         </v-card-title>
         <v-card-text>
           On est super contents de te voir ici. Bonne visite sur notre site !
