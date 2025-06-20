@@ -1,5 +1,8 @@
 <template>
   <v-container>
+    <v-card elevation="2" class="pa-5">
+      <v-card-title class="text-h5 mb-4">Inscrivez-vous</v-card-title>
+
     <v-form ref="form" @submit.prevent="submitRegister" v-model="valid">
       <v-text-field
         v-model="email"
@@ -26,6 +29,7 @@
 
       <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
     </v-form>
+    </v-card>
   </v-container>
 </template>
 

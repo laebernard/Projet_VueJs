@@ -1,30 +1,33 @@
 <template>
-  <v-container class="form-container" fluid>
-    <v-form ref="form" @submit.prevent="submitLogin" v-model="valid" class="form-content">
-      <v-text-field
-        v-model="email"
-        label="Email"
-        :rules="[rules.required, rules.email]"
-        required
-      />
-      <v-text-field
-        v-model="password"
-        label="Mot de passe"
-        type="password"
-        :rules="[rules.required]"
-        required
-      />
+  <v-container class="form-container bg-color-black" fluid>
+    <v-card elevation="2" class="pa-5">
+      <v-card-title class="text-h5 mb-4">Connectez-vous</v-card-title>
+      <v-form ref="form" @submit.prevent="submitLogin" v-model="valid" class="form-content">
+        <v-text-field
+          v-model="email"
+          label="Email"
+          :rules="[rules.required, rules.email]"
+          required
+        />
+        <v-text-field
+          v-model="password"
+          label="Mot de passe"
+          type="password"
+          :rules="[rules.required]"
+          required
+        />
 
-      <v-btn :disabled="!valid" type="submit" color="#7b6355">Se connecter</v-btn>
+        <v-btn :disabled="!valid" type="submit" color="#7b6355" class="mb-4">Se connecter</v-btn>
 
-      <p>
-        Vous n'avez pas de compte ?
-        <router-link to="/inscription" class="inscription-link">
-          Inscrivez-vous
-        </router-link>
-      </p>
-      <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
-    </v-form>
+        <p>
+          Vous n'avez pas de compte ?
+          <router-link to="/inscription" class="inscription-link">
+            <strong> Inscrivez-vous </strong>
+          </router-link>
+        </p>
+        <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
+      </v-form>
+    </v-card>
   </v-container>
 </template>
 
