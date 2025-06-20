@@ -30,4 +30,11 @@ font-size: 28px;
 
 .v-card-text p {
     margin-bottom: 16px;
+    font-weight: 600;
 }
+.v-card{padding:24px; background-color: #f8f8ee;}
+.v-text-field{
+    margin-top:40px;
+}
+.v-card-actions .v-btn__content{color:#7b6355;font-weight: 600;}
+.v-card-actions .v-btn__content:hover{background-color:#f8f8ee;}
