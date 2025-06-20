@@ -5,6 +5,8 @@ import PanierPage from '@/views/Panier.vue'
 import CommandePage from '@/views/Commande.vue'
 import HomePage from '@/views/HomePage.vue'
 import ConfirmationPage from '@/views/Confirmation.vue'
+import InscriptionPage from '@/views/Inscription.vue'
+import ConnexionnPage from '@/views/Connexion.vue'
 
 const routes = [
 {
@@ -36,6 +38,16 @@ const routes = [
     path: '/confirmation',
     name: 'confirmation',
     component: ConfirmationPage,
+  },
+  {
+    path: '/inscription',
+    name: 'inscription',
+    component: InscriptionPage,
+  },
+  {
+    path: '/connexion',
+    name: 'connexion',
+    component: ConnexionnPage,
   },
 
 ]
