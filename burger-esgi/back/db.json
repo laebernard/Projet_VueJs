@@ -14,6 +14,16 @@
       "email": "lisa@gmail.com",
       "password": "$2a$10$WB2Woa5dQpLrMRpQ341abe/zHFoQAT485gz5kfC2o7hyvGdygLaF.",
       "id": 3
+    },
+    {
+      "email": "lisaI@gmail.com",
+      "password": "$2a$10$edhurGDaGFkhh9iIHvQove1XvKt7sBZ19LQRkh6P4j3Izk/VMbdMS",
+      "id": 4
+    },
+    {
+      "email": "lis@gmail.com",
+      "password": "$2a$10$lHFVEpZyQMAs.MPOQ4QhROdIb/W9Awe03Yf2.u58rGBn3fdkoBOS.",
+      "id": 5
     }
   ],
   "burgers": [
@@ -110,6 +120,5 @@
         "Confiture d'oignons"
       ]
     }
-
   ]
 }

@@ -1,6 +1,7 @@
 <template>
-  <v-container class="form-container bg-color-black" fluid>
+  <v-container class="form-container bg-color-black" fluid style="background-color:antiquewhite">
     <v-card elevation="2" class="pa-5">
+      <div style="display:flex;justify-content:center;"><img :src="logo" alt="logo" class="logo" loading="lazy" style="width:115px;justify-content:center;" /></div>
       <v-card-title class="text-h5 mb-4">Connectez-vous</v-card-title>
       <v-form ref="form" @submit.prevent="submitLogin" v-model="valid" class="form-content">
         <v-text-field
@@ -36,6 +37,7 @@ import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useUserStore } from '@/store/user'
 import '@/assets/connexion.css'
+import logo from '@/assets/logo.png'
 
 const router = useRouter()
 const userStore = useUserStore()

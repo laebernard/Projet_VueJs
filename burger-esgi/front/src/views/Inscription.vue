@@ -1,6 +1,7 @@
-<template>
+<template >
   <v-container>
     <v-card elevation="2" class="pa-5">
+            <div style="display:flex;justify-content:center;"><img :src="logo" alt="logo" class="logo" loading="lazy" style="width:115px;justify-content:center;" /></div>
       <v-card-title class="text-h5 mb-4">Inscrivez-vous</v-card-title>
 
     <v-form ref="form" @submit.prevent="submitRegister" v-model="valid">
@@ -36,7 +37,7 @@
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
-
+import logo from '@/assets/logo.png'
 const router = useRouter()
 
 const email = ref('')

@@ -4,23 +4,7 @@
       <v-card-title class="text-h5 mb-4">Finaliser ma commande</v-card-title>
       <v-form ref="form" @submit.prevent="submitOrder">
         <v-row dense>
-          <!-- <v-col cols="12">
-            <v-text-field
-              v-model="order.name"
-              label="Nom"
-              :rules="[rules.required]"
-              required
-            ></v-text-field>
-          </v-col>
 
-          <v-col cols="12">
-            <v-text-field
-              v-model="order.email"
-              label="Email"
-              :rules="[rules.required, rules.email]"
-              required
-            ></v-text-field>
-          </v-col> -->
 
           <v-col cols="12">
             <v-text-field
