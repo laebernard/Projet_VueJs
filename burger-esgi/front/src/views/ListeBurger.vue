@@ -63,6 +63,7 @@
       <v-number-input
         control-variant="split"
         v-model="selectedQty"
+        :min="1"
         @update:modelValue="onQuantityChange"
       />
     </v-card-text>

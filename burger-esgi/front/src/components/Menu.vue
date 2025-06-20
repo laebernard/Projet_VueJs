@@ -35,10 +35,14 @@
 
 <script setup>
 import { useCartStore } from '@/store/cart'
+import { useUserStore } from '@/store/user'
 const cartStore = useCartStore()
+const userStore = useUserStore()
 
 function logout() {
   cartStore.clearCart()
+  userStore.logout()
+
 }
 </script>
 
