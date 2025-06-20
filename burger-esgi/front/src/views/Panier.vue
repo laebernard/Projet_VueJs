@@ -38,7 +38,7 @@
           <v-card-title class="subtitle">Paiement</v-card-title>
 
           <v-card-text>
-            <v-btn color="green" size="large" block class="pay-button">
+            <v-btn color="green" size="large" block class="pay-button" :to="{ name: 'commande' }">
               Valider et payer
             </v-btn>
 
