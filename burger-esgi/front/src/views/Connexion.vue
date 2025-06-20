@@ -68,12 +68,14 @@ async function submitLogin() {
     }
 
     const data = await res.json()
-    userStore.setUser(data.user)
-    localStorage.setItem('token', data.token)
+    userStore.setUser(data.user, data.accessToken)
+    localStorage.setItem('token', data.accessToken)
 
     router.push('/home')
   } catch (e) {
     error.value = 'Erreur de mot de passe ou email'
   }
 }
+
+
 </script>

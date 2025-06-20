@@ -5,8 +5,11 @@ export const useUserStore = defineStore('user', {
     prenom: '' as string,
     hasSeenModal: false,
     token: '' as string,
-    email: '' as string,     
+    email: '' as string,
   }),
+  getters: {
+    isLoggedIn: (state) => !!state.token && state.token.length > 0,
+  },
   actions: {
     setPrenom(nom: string) {
       this.prenom = nom
@@ -18,6 +21,7 @@ export const useUserStore = defineStore('user', {
       if (user.prenom) this.prenom = user.prenom
       if (user.email) this.email = user.email
       this.token = token
+      localStorage.setItem('token', token)
     },
     logout() {
       this.prenom = ''
@@ -25,7 +29,7 @@ export const useUserStore = defineStore('user', {
       this.token = ''
       this.hasSeenModal = false
       localStorage.removeItem('token')
-    }
+    },
   },
   persist: true
 })
