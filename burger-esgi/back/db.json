@@ -78,6 +78,38 @@
         "Tomate",
         "Mayonnaise épicée"
       ]
+    },
+    {
+      "id": 5,
+      "name": "Double Beef Deluxe",
+      "description": "Deux steaks juteux avec double fromage et sauce spéciale.",
+      "price": 16,
+      "imageSrc": "https://images.pexels.com/photos/2983101/pexels-photo-2983101.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain sésame",
+        "Double boeuf",
+        "Double cheddar",
+        "Salade",
+        "Tomate",
+        "Oignons caramélisés",
+        "Sauce spéciale"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Blue Cheese Burger",
+      "description": "Un burger au fromage bleu pour les amateurs de saveurs fortes.",
+      "price": 14.5,
+      "imageSrc": "https://images.pexels.com/photos/5175505/pexels-photo-5175505.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+      "ingredients": [
+        "Pain rustique",
+        "Boeuf",
+        "Fromage bleu",
+        "Roquette",
+        "Noix",
+        "Confiture d'oignons"
+      ]
     }
+
   ]
 }
