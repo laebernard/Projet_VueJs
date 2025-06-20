@@ -4,6 +4,11 @@
       "email": "laetitia@gmail.com",
       "password": "$2a$10$ikfpOA4sMXvghrOhFbePUuhpJtYq.UZvgQbuwQ3XqOb0ztfR.kKyq",
       "id": 1
+    },
+    {
+      "email": "laetitia.bernard1806@gmail.com",
+      "password": "$2a$10$cJEYTfVl8N6/UpeE9wfEu.3Ed65z4kFODdP4iC.491/D9zdyoQJz6",
+      "id": 2
     }
   ],
   "burgers": [

@@ -25,12 +25,21 @@
 
       <v-icon v-else class="cart-icon">mdi-cart</v-icon>
     </v-btn>
+
+    <v-btn icon :to="{ name: 'connexion' }" class="cart-button" @click="logout">
+
+      <v-icon >mdi-logout</v-icon>
+    </v-btn>
   </v-app-bar>
 </template>
 
 <script setup>
 import { useCartStore } from '@/store/cart'
 const cartStore = useCartStore()
+
+function logout() {
+  cartStore.clearCart()
+}
 </script>
 
 <style scoped>
