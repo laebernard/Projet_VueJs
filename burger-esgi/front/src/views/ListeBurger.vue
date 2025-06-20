@@ -37,6 +37,8 @@
       ></v-img>
       
       <p>{{ selectedCard?.description }}</p>
+      <p><strong>Prix : {{ selectedCard?.price }} €</strong></p>
+
 
       <div v-if="customIngredients.length > 0">
         <h3>Ingrédients</h3>
@@ -69,8 +71,6 @@
           @update:modelValue="onQuantityChange"
         />
       </div>
-
-      <p><strong>Prix : {{ selectedCard?.price }} €</strong></p>
 
 
     </v-card-text>
