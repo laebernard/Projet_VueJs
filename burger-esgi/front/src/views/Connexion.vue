@@ -1,6 +1,6 @@
 <template>
-  <v-container>
-    <v-form ref="form" @submit.prevent="submitLogin" v-model="valid">
+  <v-container class="form-container" fluid>
+    <v-form ref="form" @submit.prevent="submitLogin" v-model="valid" class="form-content">
       <v-text-field
         v-model="email"
         label="Email"
@@ -17,6 +17,12 @@
 
       <v-btn :disabled="!valid" type="submit" color="primary">Se connecter</v-btn>
 
+      <p>
+        Vous n'avez pas de compte ?
+        <router-link to="/inscription" class="inscription-link">
+          Inscrivez-vous
+        </router-link>
+      </p>
       <v-alert v-if="error" type="error" dense>{{ error }}</v-alert>
     </v-form>
   </v-container>
@@ -26,6 +32,7 @@
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useUserStore } from '@/store/user'
+import '@/assets/connexion.css'
 
 const router = useRouter()
 const userStore = useUserStore()
@@ -45,7 +52,7 @@ async function submitLogin() {
   if (!form.value.validate()) return
 
   try {
-    const res = await fetch('http://localhost:3000/auth/login', {
+    const res = await fetch('http://localhost:3000/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -61,13 +68,12 @@ async function submitLogin() {
     }
 
     const data = await res.json()
-    // Sauvegarde token et infos user dans store
     userStore.setUser(data.user)
     localStorage.setItem('token', data.token)
 
-    router.push('/')
+    router.push('/home')
   } catch (e) {
-    error.value = 'Erreur réseau'
+    error.value = 'Erreur de mot de passe ou email'
   }
 }
 </script>

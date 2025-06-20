@@ -10,16 +10,11 @@ import ConnexionnPage from '@/views/Connexion.vue'
 
 const routes = [
 {
-    path: '/',
+    path: '/home',
     name: 'home',
     component: HomePage,
   },
   {
-    path: '/liste-bugers',
-    name: 'burgers',
-    component: ListBurgerPage,
-  },
-    {
     path: '/liste-bugers',
     name: 'burgers',
     component: ListBurgerPage,
@@ -45,7 +40,7 @@ const routes = [
     component: InscriptionPage,
   },
   {
-    path: '/connexion',
+    path: '/',
     name: 'connexion',
     component: ConnexionnPage,
   },

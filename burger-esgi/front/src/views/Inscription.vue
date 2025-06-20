@@ -70,7 +70,7 @@ async function submitRegister() {
     }
 
     // succès, redirige vers login
-    router.push('/connexion')
+    router.push('/')
   } catch (e) {
     error.value = 'Erreur réseau'
   }
