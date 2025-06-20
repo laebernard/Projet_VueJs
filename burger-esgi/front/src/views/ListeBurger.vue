@@ -37,7 +37,6 @@
       ></v-img>
       
       <p>{{ selectedCard?.description }}</p>
-      <p><strong>{{ selectedCard?.price }} €</strong></p>
 
       <div v-if="customIngredients.length > 0">
         <h3>Ingrédients</h3>
@@ -60,12 +59,20 @@
         </v-list>
       </div>
 
-      <v-number-input
-        control-variant="split"
-        v-model="selectedQty"
-        :min="1"
-        @update:modelValue="onQuantityChange"
-      />
+      <div style="width: 50%;">
+        <label for="quantity-input" style="display: block; margin-bottom: 4px;">Quantité</label>
+        <v-number-input
+          id="quantity-input"
+          control-variant="split"
+          v-model="selectedQty"
+          :min="1"
+          @update:modelValue="onQuantityChange"
+        />
+      </div>
+
+      <p><strong>Prix : {{ selectedCard?.price }} €</strong></p>
+
+
     </v-card-text>
 
     <v-card-actions class="dialog-actions">
