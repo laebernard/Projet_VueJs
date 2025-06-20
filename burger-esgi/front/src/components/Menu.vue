@@ -1,7 +1,7 @@
 <template>
   <v-app-bar style="background-color: #f8f8ee">
-    <v-toolbar-title>BurgerEsgi</v-toolbar-title>
-
+    <div><img :src="logo" alt="logo" class="logo" loading="lazy" style="width:90px;padding:2px 2px 2px 16px;" /></div>
+    <v-spacer></v-spacer>
     <div class="center-buttons">
       <v-btn text :to="{ name: 'home' }">Accueil</v-btn>
       <v-btn text :to="{ name: 'burgers' }">Nos burgers</v-btn>
@@ -36,6 +36,7 @@
 <script setup>
 import { useCartStore } from '@/store/cart'
 import { useUserStore } from '@/store/user'
+import logo from '@/assets/logo.png'
 const cartStore = useCartStore()
 const userStore = useUserStore()
 

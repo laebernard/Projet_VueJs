@@ -10,13 +10,6 @@ const showWelcomeModal = ref(false)
 const prenom = ref('')
 const userStore = useUserStore()
 onMounted(() => {
-//   showInputModal.value = true
-// })
-
-// function validerPrenom() {
-//   showInputModal.value = false
-//   showWelcomeModal.value = true
-// }
 
   if (!userStore.hasSeenModal) {
     showInputModal.value = true
