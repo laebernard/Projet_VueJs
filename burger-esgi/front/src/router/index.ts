@@ -8,6 +8,7 @@ import ConfirmationPage from '@/views/Confirmation.vue'
 import InscriptionPage from '@/views/Inscription.vue'
 import ConnexionnPage from '@/views/Connexion.vue'
 import { useUserStore } from '@/store/user'
+import vitrine from '@/views/Vitrine.vue'
 
 
 const publicRoutes = [
@@ -17,15 +18,20 @@ const publicRoutes = [
     component: InscriptionPage,
   },
   {
-    path: '/',
+    path: '/connexion',
     name: 'connexion',
     component: ConnexionnPage,
+  },
+  {
+    path: '/',
+    name: 'vitrine',
+    component: vitrine,
   },
 
 ]
 const protectedRoutes = [
-{
-    path: '/home',
+  {
+    path: '/acceuil',
     name: 'home',
     component: HomePage,
     beforeEnter: [AuthGuard],

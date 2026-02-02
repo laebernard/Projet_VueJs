@@ -4,7 +4,7 @@ import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 
 const route = useRoute();
-const isPublicRoute = computed(() => route.path === '/' || route.path === '/inscription');
+const isPublicRoute = computed(() => route.path === '/' || route.path === '/inscription' || route.path === '/connexion');
 </script>
 
 <template>

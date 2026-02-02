@@ -74,7 +74,7 @@ async function submitRegister() {
       return
     }
 
-    router.push('/')
+    router.push('/acceuil')
   } catch (e) {
     error.value = 'Erreur réseau'
   }

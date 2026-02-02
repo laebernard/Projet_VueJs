@@ -76,7 +76,7 @@ async function submitLogin() {
     userStore.setUser(data.user, data.accessToken)
     localStorage.setItem('token', data.accessToken)
 
-    router.push('/home')
+    router.push('/acceuil')
   } catch (e) {
     error.value = 'Erreur de mot de passe ou email'
   }

@@ -24,6 +24,21 @@
       "email": "lis@gmail.com",
       "password": "$2a$10$lHFVEpZyQMAs.MPOQ4QhROdIb/W9Awe03Yf2.u58rGBn3fdkoBOS.",
       "id": 5
+    },
+    {
+      "email": "lisa7@gmail.com",
+      "password": "$2a$10$MA8OsuKMpiWRy1q5i5zY5eWXzhjgZg992N0.VHfnkIk0y7n.uUouy",
+      "id": 6
+    },
+    {
+      "email": "lisa4@gmail.com",
+      "password": "$2a$10$PcWeTfrO.fOLsp6lFao3KuFD4zJ1iF9fcm5ukzvlZB48Eo6NK/xF2",
+      "id": 7
+    },
+    {
+      "email": "lisaa@gmail.com",
+      "password": "$2a$10$xCNnMm8Lx3LRVnmMdriYwONvarnWKeYeI1jwqm1S9x4tshgmUHso2",
+      "id": 8
     }
   ],
   "burgers": [
